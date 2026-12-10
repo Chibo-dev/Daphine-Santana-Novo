@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "bricolage links",
+        "createdAt": "2026-12-10T20:37:54.253Z",
+        "reason": "Claude: 'Bricolage Links' is a 15 KB glyph subset of the documented Bricolage Grotesque, renamed only so /links never fetches the full file"
+      }
+    ]
+  }
+}
